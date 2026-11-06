@@ -38,9 +38,21 @@
 
 ## Problema 3 · Compras (AC2_P3_Compras.c)
 
-| Datos de entrada | Proceso | Datos de salida | Limitaciones |
-|---|---|---|---|
-|  |  |  |  |
+| Datos de entrada |        Proceso          |             Datos de salida                 | 
+--------------------------------------------------------------------------------------------
+|      Nombre      |   Arreglos paralelos    |Cliente: Ana Garcia                          |
+| varios productos |        un for           |Producto               Precio Cant  Subtotal |
+|  precio unitario | fgets para los nombres  |Teclado                 60.00    2    120.00 |
+|     Cantidad     |       getchar           |Mouse                   25.00    1     25.00 |
+|     Subtotal     |                         |Monitor                350.00    1    350.00 | 
+|      total       |                         |Productos registrados: 3                     |
+|    descuento     |                         |Productos registrados: 3                     |
+|    impuesto      |                         |Descuento:                  24.75 (5%)       |
+                                             |Total con descuento:       470.25            |
+                                             |Impuesto (13%):             61.13            |
+                                             |TOTAL A PAGAR:             531.38            |
+| Limitaciones |
+----------------
 
 **Ejecución con los datos del ejemplo:**
 
