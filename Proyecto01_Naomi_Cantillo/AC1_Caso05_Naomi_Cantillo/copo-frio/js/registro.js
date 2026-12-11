@@ -26,7 +26,7 @@ class Registro {
     // if: cantidad >= CANTIDAD_DESCUENTO →
     //     subtotal × PORCENTAJE / 100 (redondeado)
     if (this.cantidad >= CANTIDAD_DESCUENTO) {
-      return Math.round((this.subtotal * PORCENTAJE_DESCUENTO) / 100);
+      return Math.round((this.subtotal() * PORCENTAJE_DESCUENTO) / 100);
     } else {
       return 0;
     }
@@ -36,7 +36,7 @@ class Registro {
   total() {
     // subtotal - descuento + (PRECIO_EXTRA si extra es true; si no, 0)
     const precio_Extra = this.extra ? PRECIO_EXTRA : 0;
-    return this.subtotal - this.descuento + precio_Extra;
+    return this.subtotal() - this.descuento() + precio_Extra;
   }
 
   resumen() {
@@ -44,6 +44,6 @@ class Registro {
     // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
     const total = this.total().toLocaleString("es-CR");
     const fecha = new Date(this.fecha).toLocaleDateString("es-CR");
-    `${this.cliente} . ${this.cantidad} . ${this.nombre} . ${total} . ${fecha}`;
+    return `${this.cliente} . ${this.cantidad} x ${this.item.nombre} . ${total} . ${fecha}`;
   }
 }
