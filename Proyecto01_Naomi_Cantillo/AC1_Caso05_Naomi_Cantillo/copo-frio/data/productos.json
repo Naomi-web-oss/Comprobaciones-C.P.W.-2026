@@ -1,0 +1,21 @@
+{
+  "negocio": "Heladería Copo Frío",
+  "productos": [
+    { "codigo": "HE-01", "nombre": "Copa de vainilla", "categoria": "helado",
+      "precio": 2500, "disponible": true, "destacado": false },
+    { "codigo": "HE-02", "nombre": "Copa de fresa", "categoria": "helado",
+      "precio": 2500, "disponible": true, "destacado": false },
+    { "codigo": "HE-03", "nombre": "Banana split", "categoria": "helado",
+      "precio": 4500, "disponible": true, "destacado": true },
+    { "codigo": "HE-04", "nombre": "Batido de mora", "categoria": "batido",
+      "precio": 3000, "disponible": true, "destacado": false },
+    { "codigo": "HE-05", "nombre": "Batido de cas", "categoria": "batido",
+      "precio": 3000, "disponible": false, "destacado": false },
+    { "codigo": "HE-06", "nombre": "Brownie con helado", "categoria": "postre",
+      "precio": 3800, "disponible": true, "destacado": false },
+    { "codigo": "HE-07", "nombre": "Tres leches", "categoria": "postre",
+      "precio": 2800, "disponible": true, "destacado": false },
+    { "codigo": "HE-08", "nombre": "Flan de coco", "categoria": "postre",
+      "precio": 2200, "disponible": false, "destacado": false }
+  ]
+}
